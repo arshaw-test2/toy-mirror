@@ -1,1 +1,1 @@
-export const liveValue = 3;
+export const liveValue = 1;
